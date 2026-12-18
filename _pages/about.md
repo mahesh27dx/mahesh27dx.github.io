@@ -8,20 +8,20 @@ redirect_from:
   - /about.html
 ---
 
-To begin with, I want to thank you for visiting my blog page. The blog contains documentation of ideas, thoughts about science and philosophy.
+To begin with, I want to thank you for visiting my blog page. This space is a collection of my ideas, notes, and thoughts on science and philosophy.
 
-Why writing? Without documentation, we forget how we do or improve what we did before. That's the primary concern for me. Please feel free to let me know with your feedback if there is an area of improvement in my posts. 😎
+Why writing? Without documentation, we easily forget how we did something and lose chance to improve on what we did before or improve what we did before. That's my main motivation here. Please feel free to share your feedback if you see any room for improvement in my posts. 😎
 
-In case any of my blog posts you find interesting and helpful, and you want ot thank/support me for that, you can <br/>
+If you find any of my posts interesting or helpful, and would like to say thanks or support my work, you can, you can <br/>
 [Buy me a Coffee](https://www.buymeacoffee.com/maheshyadav). 😃
 
 ## About Myself
 
-I am a PhD student in the Statistical Physics and Soft Matter Theory group at the Institute of Physics, Johannes Gutenberg University Mainz. My work brings together computational statistical physics, soft matter, and biophysics to understand how molecular interactions give rise to complex behaviour in biological systems.
+I am a doctoral candidate in the Condensed Matter Theory group at the Institute of Physics, Johannes Gutenberg University Mainz. 
 
-My doctoral research focuses on the phase behaviour and dynamics of RNA-binding proteins, particularly FUS and TDP-43, and the role of intrinsically disordered protein regions. I study how these proteins form biomolecular condensates through liquid–liquid phase separation, and how their molecular features influence the properties of these assemblies. As part of CRC 1551, my work explores polymer concepts related to post-translational modifications of RNA-binding proteins linked to neurodegeneration.
+My doctoral research focuses on the phase behaviour and dynamics of Intrinsically disordred RNA-binding proteins (IDPs). I study how these proteins form biomolecular condensates through liquid–liquid phase separation, and how their molecular features influence the properties of these assemblies. As part of CRC 1551, my work explores polymer concepts related to post-translational modifications of RNA-binding proteins linked to neurodegeneration.
 
-I use coarse-grained and multiscale molecular dynamics simulations on high-performance computing systems to connect molecular interactions with collective behaviour. I am also interested in developing efficient simulation approaches and using data science and machine learning to extract physical insight from complex simulation data. My earlier research explored diffusion in crowded lipid membranes and the unbinding transition of grafted polymers.
+I use multi-scale molecular dynamics simulations on high-performance computing systems to connect molecular interactions with collective behaviour. I am also interested in developing efficient simulation approaches and machine learning to extract physical insight from complex simulation data.
 
 Alongside research, I have taught tutorials in statistical physics and quantum mechanics and contributed to a coarse-graining tutorial. You can read more about my [research]({{ '/research/' | relative_url }}) and [publications]({{ '/publications/' | relative_url }}), or find my academic background in my [CV]({{ '/cv/' | relative_url }}).
 
