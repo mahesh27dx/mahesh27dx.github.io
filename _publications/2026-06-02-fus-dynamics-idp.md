@@ -2,8 +2,8 @@
 title: "On the dynamics of intrinsically disordered protein FUS"
 collection: publications
 permalink: /publications/2026-fus-dynamics-idp
-date: 2026-06-02
-authors: '<em>M. Yadav</em> and L. S. Stelzl'
+date: 2026-12-22
+authors: '<em>M. Yadav</em>, F. Schmid, L. S. Stelzl'
 venue: 'In preparation'
 abbr: 'In prep.'
 excerpt: ''

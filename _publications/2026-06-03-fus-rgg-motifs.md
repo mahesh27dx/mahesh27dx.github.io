@@ -3,7 +3,7 @@ title: "RGG motifs govern subcellular localization, condensation properties and 
 collection: publications
 permalink: /publications/2026-fus-rgg-motifs
 date: 2026-06-03
-authors: '<em>M. Yadav</em>*, E. L. Sternburg*, &hellip;, L. S. Stelzl*, and D. Dormann*'
+authors: '<em>M. Yadav</em>*, E. L. Sternburg*, &hellip;, D. Dormann*, and L. S. Stelzl*'
 venue: 'In preparation'
 abbr: 'In prep.'
 excerpt: ''
